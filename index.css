@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ===== Custom Scrollbar ===== */
+#tasklist::-webkit-scrollbar {
+  height: 6px;
+}
+
+#tasklist::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+#tasklist::-webkit-scrollbar-thumb {
+  background: #555;
+  border-radius: 10px;
+}
+
+#tasklist::-webkit-scrollbar-thumb:hover {
+  background: #777;
+}
